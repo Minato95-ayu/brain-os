@@ -46,7 +46,7 @@ flowchart TD
 ## 🛡️ Production Verification Proof
 
 Run the verification test:
-`ash
+```bash
 aayu run examples/test_brain.aayu
 ```
 
