@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ghrit-igl/brain-os"><img src="https://img.shields.io/badge/Agent-Autonomous-purple?style=for-the-badge&logo=openai" alt="Agent"/></a>
-  <a href="https://github.com/Ghrit-igl/brain-os"><img src="https://img.shields.io/badge/Security-Anti--Hallucination-green?style=for-the-badge" alt="Anti Hallucination"/></a>
-  <a href="https://github.com/Ghrit-igl/brain-os"><img src="https://img.shields.io/badge/Tokens-70%25_Compressed-blue?style=for-the-badge" alt="Token Budget"/></a>
+  <a href="https://github.com/Minato95-ayu/brain-os"><img src="https://img.shields.io/badge/Agent-Autonomous-purple?style=for-the-badge&logo=openai" alt="Agent"/></a>
+  <a href="https://github.com/Minato95-ayu/brain-os"><img src="https://img.shields.io/badge/Security-Anti--Hallucination-green?style=for-the-badge" alt="Anti Hallucination"/></a>
+  <a href="https://github.com/Minato95-ayu/brain-os"><img src="https://img.shields.io/badge/Tokens-70%25_Compressed-blue?style=for-the-badge" alt="Token Budget"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-pink?style=for-the-badge" alt="License"/></a>
 </p>
 
@@ -15,7 +15,7 @@
 
 **BrainOS** is an autonomous multi-agent software engineering framework and Intent-to-Code architecture compiler. Unlike generic prompt wrappers that hallucinate syntax and leak credentials, BrainOS provides deterministic guardrails:
 1. **Semantic Intent Parser**: Deconstructs natural human intent into strict structural dependency graphs.
-2. **Anti-Hallucination Shield**: Intercepts synthetic code and flags alien syntax leaks (def, unction, curly braces).
+2. **Anti-Hallucination Shield**: Intercepts synthetic code and flags alien syntax leaks (def, function, curly braces).
 3. **Architecture Freeze & Guard**: Locks mission-critical foundations (Lexer, Parser, VM) against accidental AI mutations.
 4. **Token-Budgeting Context Handoff**: Compresses complex multi-turn developer state into compact handoff vectors (&lt; 50 tokens).
 
@@ -23,7 +23,7 @@
 
 ## 🏛️ System Architecture
 
-`mermaid
+```mermaid
 flowchart TD
     subgraph HumanInput["Human / Agent Intent"]
         INT["Natural Language Developer Intent"] --> PARSE["Semantic Intent Parser & Entity Resolver"]
@@ -39,7 +39,7 @@ flowchart TD
         SHIELD --> CODE["Self-Contained Single-File Target Application"]
         SHIELD --> HANDOFF["Token-Budgeted Session Checkpoint (< 50 tokens)"]
     end
-`
+```
 
 ---
 
@@ -48,10 +48,10 @@ flowchart TD
 Run the verification test:
 `ash
 aayu run examples/test_brain.aayu
-`
+```
 
 Output:
-`
+```
 ========================================
      AAYU BRAINOS AI-GUARD SYSTEM       
 ========================================
@@ -73,9 +73,9 @@ Output:
 ========================================
    [AAYU BRAINOS VALIDATION SUCCESS]    
 ========================================
-`
+```
 
 ---
 
 ## 📄 License
-MIT License (c) 2026 Ayush Kaushik ([@Ghrit-igl](https://github.com/Ghrit-igl)).
+MIT License (c) 2026 Ayush Kaushik ([@Minato95-ayu](https://github.com/Minato95-ayu)).
